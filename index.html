@@ -9,12 +9,16 @@ html,body{margin:0;height:100%;font-family:Georgia,"Times New Roman",serif;backg
 body{display:flex;align-items:center;justify-content:center}
 .banner{width:100%;padding:64px 24px;text-align:center}
 h1{margin:0;font-weight:normal;font-size:clamp(40px,10vw,96px);letter-spacing:.04em}
-.search{max-width:640px;margin:40px auto 0;text-align:left}
+form{max-width:640px;margin:40px auto 0;display:flex;gap:8px}
+input[type=search]{flex:1;min-width:0;font:inherit;font-size:18px;padding:12px 16px;border:1px solid #1A1A1A;border-radius:4px;background:#fff;color:#1A1A1A}
+button{font:inherit;font-size:18px;padding:12px 20px;border:1px solid #1A1A1A;border-radius:4px;background:#1A1A1A;color:#F7F5F0;cursor:pointer}
 </style>
 </head>
 <body>
 <div class="banner"><h1>alessa.ae</h1>
-<div class="search"><div class="gcse-search"></div></div></div>
-<script async src="https://cse.google.com/cse.js?cx=87e863335005042be"></script>
+<form action="https://www.google.com/search" method="get" target="_blank">
+<input type="search" name="q" placeholder="Search Google" aria-label="Search Google" autocomplete="off" required>
+<button type="submit">Search</button>
+</form></div>
 </body>
 </html>
